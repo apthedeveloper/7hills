@@ -1,0 +1,6 @@
+Log Type,Status,Details
+Secure Boot,Disabled,Checked via Registry
+Firmware Integrity,Passed,firmware.bin
+Malware Scan,Clean,No threats found
+Firewall Config,Valid,All ports secure
+Vulnerability Scan,Passed,No known CVEs detected

@@ -1,0 +1,55 @@
+2025-03-17 12:18:21,712 - INFO - Starting security scan for nparekh2511@yahoo.com (Scan ID: SCAN-20250317121821)
+2025-03-17 12:18:27,267 - ERROR - Error scanning nparekh2511@yahoo.com: string indices must be integers, not 'str'
+2025-03-17 12:18:45,517 - INFO - Starting security scan for nparekh2511@yahoo.com (Scan ID: SCAN-20250317121845)
+2025-03-17 12:18:51,127 - ERROR - Error scanning nparekh2511@yahoo.com: string indices must be integers, not 'str'
+2025-03-17 12:23:50,534 - INFO - JSON report saved: reports\scan_results_20250317_122350.json
+2025-03-17 12:23:50,535 - INFO - CSV report saved: reports\scan_results_20250317_122350.csv
+2025-03-17 12:23:50,542 - INFO - PDF report saved: reports\scan_results_20250317_122350.pdf
+2025-03-17 12:27:08,968 - INFO - Starting security scan for nparekh2511@yahoo.com (Scan ID: SCAN-20250317122708)
+2025-03-17 12:27:14,668 - INFO - JSON report saved: reports\scan_results_20250317_122714.json
+2025-03-17 12:27:14,669 - INFO - CSV report saved: reports\scan_results_20250317_122714.csv
+2025-03-17 12:27:14,677 - INFO - PDF report saved: reports\scan_results_20250317_122714.pdf
+2025-03-17 12:27:14,680 - INFO - Scan completed for nparekh2511@yahoo.com (Scan ID: SCAN-20250317122708)
+2025-03-17 12:31:38,219 - INFO - Starting security scan for nparekh2511@yahoo.com (Scan ID: SCAN-20250317123138)
+2025-03-17 12:31:45,114 - INFO - JSON report saved: reports\scan_results_20250317_123145.json
+2025-03-17 12:31:45,116 - INFO - CSV report saved: reports\scan_results_20250317_123145.csv
+2025-03-17 12:31:45,128 - INFO - PDF report saved: reports\scan_results_20250317_123145.pdf
+2025-03-17 12:31:45,131 - INFO - Scan completed for nparekh2511@yahoo.com (Scan ID: SCAN-20250317123138)
+2025-03-17 12:33:49,593 - INFO - Starting security scan for nkparekh2511@gmail.com (Scan ID: SCAN-20250317123349)
+2025-03-17 12:33:50,240 - INFO - JSON report saved: reports\scan_results_20250317_123350.json
+2025-03-17 12:33:50,243 - INFO - CSV report saved: reports\scan_results_20250317_123350.csv
+2025-03-17 12:33:50,251 - INFO - PDF report saved: reports\scan_results_20250317_123350.pdf
+2025-03-17 12:33:50,252 - INFO - Scan completed for nkparekh2511@gmail.com (Scan ID: SCAN-20250317123349)
+2025-03-17 12:37:15,460 - INFO - Starting security scan for parekh4008@gmail.com (Scan ID: SCAN-20250317123715)
+2025-03-17 12:37:16,898 - INFO - JSON report saved: reports\scan_results_20250317_123716.json
+2025-03-17 12:37:16,899 - INFO - CSV report saved: reports\scan_results_20250317_123716.csv
+2025-03-17 12:37:16,907 - INFO - PDF report saved: reports\scan_results_20250317_123716.pdf
+2025-03-17 12:37:16,909 - INFO - Scan completed for parekh4008@gmail.com (Scan ID: SCAN-20250317123715)
+2025-03-26 11:08:57,026 - INFO - Starting security scan for nkparekh2511@gmail.com (Scan ID: SCAN-20250326110856)
+2025-03-26 11:08:57,564 - INFO - JSON report saved: reports\scan_results_20250326_110857.json
+2025-03-26 11:08:57,565 - INFO - CSV report saved: reports\scan_results_20250326_110857.csv
+2025-03-26 11:08:57,567 - ERROR - Error scanning nkparekh2511@gmail.com: 'Result'
+2025-03-26 11:10:07,198 - INFO - Starting security scan for nkparekh2511@gmail.com (Scan ID: SCAN-20250326111007)
+2025-03-26 11:10:07,827 - INFO - JSON report saved: reports\scan_results_20250326_111007.json
+2025-03-26 11:10:07,828 - INFO - CSV report saved: reports\scan_results_20250326_111007.csv
+2025-03-26 11:10:07,830 - ERROR - Error scanning nkparekh2511@gmail.com: 'Result'
+2025-03-26 11:14:15,918 - INFO - Starting security scan for nkparekh2511@gmail.com (Scan ID: SCAN-20250326111415)
+2025-03-26 11:14:16,156 - ERROR - Error scanning nkparekh2511@gmail.com: cannot access local variable 'scan_results' where it is not associated with a value
+2025-03-26 11:16:32,468 - INFO - Starting security scan for nkparekh2511@gmail.com (Scan ID: SCAN-20250326111632)
+2025-03-26 11:16:33,031 - ERROR - Error scanning nkparekh2511@gmail.com: cannot access local variable 'scan_results' where it is not associated with a value
+2025-03-26 11:17:46,265 - INFO - Starting security scan for nkparekh2511@gmail.com (Scan ID: SCAN-20250326111746)
+2025-03-26 11:17:46,755 - INFO - JSON report saved: reports\scan_results_20250326_111746.json
+2025-03-26 11:17:46,757 - INFO - CSV report saved: reports\scan_results_20250326_111746.csv
+2025-03-26 11:17:46,773 - INFO - PDF report saved: reports\scan_results_20250326_111746.pdf
+2025-03-26 11:17:46,785 - INFO - Scan completed for nkparekh2511@gmail.com (Scan ID: SCAN-20250326111746)
+2025-03-26 11:19:39,435 - INFO - Starting security scan for nparekh2511@yahoo.com (Scan ID: SCAN-20250326111939)
+2025-03-26 11:19:45,447 - INFO - JSON report saved: reports\scan_results_20250326_111945.json
+2025-03-26 11:19:45,449 - INFO - CSV report saved: reports\scan_results_20250326_111945.csv
+2025-03-26 11:19:45,462 - INFO - PDF report saved: reports\scan_results_20250326_111945.pdf
+2025-03-26 11:19:45,464 - INFO - Scan completed for nparekh2511@yahoo.com (Scan ID: SCAN-20250326111939)
+2025-03-26 11:20:44,648 - INFO - Starting security scan for nparekh2511@yahoo.com (Scan ID: SCAN-20250326112044)
+2025-03-26 11:20:51,047 - INFO - JSON report saved: reports\scan_results_20250326_112051.json
+2025-03-26 11:20:51,052 - INFO - Scan completed for nparekh2511@yahoo.com (Scan ID: SCAN-20250326112044)
+2025-03-26 11:21:23,492 - INFO - Starting security scan for nkparekh2511@gmail.com (Scan ID: SCAN-20250326112123)
+2025-03-26 11:21:23,898 - INFO - JSON report saved: reports\scan_results_20250326_112123.json
+2025-03-26 11:21:23,899 - INFO - Scan completed for nkparekh2511@gmail.com (Scan ID: SCAN-20250326112123)

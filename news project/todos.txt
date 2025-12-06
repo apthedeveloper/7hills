@@ -1,0 +1,5 @@
+remove bookmark function
+include ads
+
+when changing profile filed should show loading
+

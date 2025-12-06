@@ -1,0 +1,120 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News Writer</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/quill@2.0.2/dist/quill.snow.css" rel="stylesheet">
+</head>
+
+<body>
+    <script>
+        if (!localStorage.getItem('isLoggedIn')) {
+            window.location.href = 'index.html';
+        }
+    </script>
+
+    <div class="container">
+        <button id="logoutBtn" class="logout-btn">Logout</button>
+        <h1>Write Your Article</h1>
+
+        <form id="articleForm">
+            <!-- Title -->
+            <div class="form-group">
+                <label for="title">Title</label>
+                <input type="text" id="title" name="title" placeholder="Enter the article title" required>
+            </div>
+
+            <!-- Slug -->
+            <div class="form-group">
+                <label for="slug">Slug</label>
+                <input type="text" id="slug" name="slug" placeholder="Enter the slug (e.g., article-title)" required>
+            </div>
+
+            <!-- Category -->
+            <div class="form-group">
+                <label for="category">Category</label>
+                <select id="category" name="category" required>
+                    <option value="Technology">Technology</option>
+                    <option value="Health">Health</option>
+                    <option value="Finance">Finance</option>
+                    <option value="Politics">Politics</option>
+                </select>
+            </div>
+
+            <!-- Tags -->
+            <div class="form-group">
+                <label for="tags">Tags (comma-separated)</label>
+                <input type="text" id="tags" name="tags" placeholder="e.g., AI, Cybersecurity, Trends" required>
+            </div>
+
+            <!-- Excerpt -->
+            <div class="form-group">
+                <label for="excerpt">Excerpt</label>
+                <textarea id="excerpt" name="excerpt" placeholder="Write a brief summary of the article..." rows="3"
+                    required></textarea>
+            </div>
+
+            <!-- Status -->
+            <div class="form-group">
+                <label for="status">Status</label>
+                <select id="status" name="status" required>
+                    <option value="draft">Draft</option>
+                    <option value="published">Published</option>
+                </select>
+            </div>
+
+            <!-- Featured Image -->
+            <div class="form-group">
+                <label for="featuredImage">Featured Image</label>
+                <input type="file" id="featuredImage" accept="image/*" required>
+                <p id="uploadStatus"></p>
+            </div>
+
+            <!-- Publish Date -->
+            <div class="form-group">
+                <label for="publishDate">Publish Date</label>
+                <input type="datetime-local" id="publishDate" name="publishDate" required>
+            </div>
+
+            <!-- Editor (Using Quill.js) -->
+            <div class="form-group">
+                <label for="editor">Content</label>
+                <div id="editor"></div>
+            </div>
+
+            <!-- Author -->
+            <div class="form-group">
+                <label for="author">Author</label>
+                <input type="text" id="author" name="author" placeholder="Enter the author's name" required>
+            </div>
+
+            <!-- Submit Button -->
+            <div class="form-group">
+                <button type="submit" class="submit-btn">Save Article</button>
+            </div>
+        </form>
+    </div>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+    const quill = new Quill('#editor', {
+        theme: 'snow',
+        modules: {
+            toolbar: [
+                [{ size: ['small', false, 'large', 'huge'] }],
+                ['bold', 'italic', 'underline'],
+                ['link', 'image']
+            ]
+        }
+    });});
+    </script>
+    <script src="assets/js/article.js" type="module"></script>
+    <script src="https://cdn.jsdelivr.net/npm/quill@2.0.2/dist/quill.js"></script>
+</body>
+
+</html>

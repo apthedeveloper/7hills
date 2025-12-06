@@ -1,0 +1,17 @@
+{
+    "Google Chrome": {
+        "Version": "134.0.6998.89",
+        "Extensions": [
+            {
+                "Extension ID": "lmjegmlicamnimmfhcmpkclmigmmcbeh",
+                "Risk Level": "Low",
+                "Description": "This extension is a verified Chrome Web Store extension.",
+                "Solution": "No action needed if trusted."
+            }
+        ]
+    },
+    "Mozilla Firefox": {
+        "Version": "Firefox Not Installed",
+        "Extensions": []
+    }
+}

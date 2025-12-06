@@ -1,0 +1,12 @@
+scan:
+  outdated_software: true
+  check_av_status: true
+  detect_misconfigurations: true
+  assess_malware_protection: true
+  generate_remediation: true
+
+output:
+  save_to_file: true
+  file_path: "output/scan_results.txt"
+  save_json: true
+  json_path: "output/scan_results.json"

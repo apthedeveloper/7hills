@@ -1,0 +1,253 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News Writer</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- Include Quill CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/quill@2.0.2/dist/quill.snow.css" rel="stylesheet">
+</head>
+
+<body>
+    <script>
+        // Check if the user is logged in
+        if (!localStorage.getItem('isLoggedIn')) {
+            window.location.href = 'index.html'; // Redirect to login page if not logged in
+        }
+    </script>
+    <div class="container">
+        <h1>Write Your Article</h1>
+
+        <form action="" method="POST">
+            <!-- Title -->
+            <div class="form-group">
+                <label for="title">Title</label>
+                <input type="text" id="title" name="title" placeholder="Enter the article title" required>
+            </div>
+
+            <!-- Slug -->
+            <div class="form-group">
+                <label for="slug">Slug</label>
+                <input type="text" id="slug" name="slug" placeholder="Enter the article slug" required>
+            </div>
+
+            <!-- Author -->
+            <!-- <div class="form-group">
+                <label for="author">Author</label>
+                <input type="text" id="author" name="author" placeholder="Enter author's name" required>
+            </div> -->
+
+            <!-- Category -->
+            <div class="form-group">
+                <label for="category">Category</label>
+                <select id="category" name="category" required>
+                    <option value="Technology">Technology</option>
+                    <option value="Health">Health</option>
+                    <option value="Finance">Finance</option>
+                    <option value="Politics">Politics</option>
+                </select>
+            </div>
+
+            <!-- Tags -->
+            <div class="form-group">
+                <label for="tags">Tags (comma separated)</label>
+                <input type="text" id="tags" name="tags" placeholder="e.g., AI, Cybersecurity, Trends" required>
+            </div>
+
+            <!-- Excerpt -->
+            <div class="form-group">
+                <label for="excerpt">Excerpt</label>
+                <textarea id="excerpt" name="excerpt" placeholder="Short excerpt for the article" required></textarea>
+            </div>
+
+            <!-- Read Time -->
+            <div class="form-group">
+                <label for="readTime">Read Time (in minutes)</label>
+                <input type="number" id="readTime" name="readTime" min="1" required>
+            </div>
+
+            <!-- Featured Image -->
+            <div class="form-group">
+                <label for="featuredImage">Featured Image</label>
+                <input type="file" id="featuredImage" accept="image/*" required>
+                <p id="uploadStatus"></p>
+            </div>
+
+            <!-- Language -->
+            <div class="form-group">
+                <label for="language">Language</label>
+                <select id="language" name="language" required>
+                    <option value="en">English</option>
+                    <option value="es">Spanish</option>
+                    <option value="fr">French</option>
+                    <option value="de">German</option>
+                    <option value="it">Italian</option>
+                </select>
+            </div>
+
+            <!-- Publish Date -->
+            <!-- <div class="form-group">
+                <label for="publishDate">Publish Date</label>
+                <input type="datetime-local" id="publishDate" name="publishDate" required>
+            </div> -->
+
+            <!-- Status (Publish or Draft) -->
+            <div class="form-group">
+                <label for="status">Status</label>
+                <select id="status" name="status" required>
+                    <option value="draft">Draft</option>
+                    <option value="published">Published</option>
+                </select>
+            </div>
+
+            <!-- Editor (Using Quill.js) -->
+            <div class="form-group">
+                <label for="editor">Content</label>
+                <div id="editor"></div>
+            </div>
+
+            <!-- Submit Button -->
+            <div class="form-group">
+                <button type="submit" class="submit-btn">Save Article</button>
+            </div>
+        </form>
+        <script>
+            document.getElementById('logoutBtn').addEventListener('click', function () {
+                localStorage.clear(); // Clear login state
+                window.location.href = 'index.html'; // Redirect to login page
+            });
+        </script>
+    </div>
+
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/10.7.2/firebase-app.js";
+        import { getAuth, createUserWithEmailAndPassword } from "https://www.gstatic.com/firebasejs/10.7.2/firebase-auth.js";
+        import { getFirestore, doc, setDoc, collection, addDoc } from "https://www.gstatic.com/firebasejs/10.7.2/firebase-firestore.js";
+        import { getStorage, ref, uploadBytes, getDownloadURL } from "https://www.gstatic.com/firebasejs/10.7.2/firebase-storage.js";
+
+        const firebaseConfig = {
+            apiKey: "AIzaSyClY1nI3WSYzWZRjzzuQfp2c6SqS2Kgh7s",
+            authDomain: "newsapp-sevenhillscyberwall.firebaseapp.com",
+            projectId: "newsapp-sevenhillscyberwall",
+            storageBucket: "newsapp-sevenhillscyberwall.firebasestorage.app",
+            messagingSenderId: "281975642371",
+            appId: "1:281975642371:web:02bbbaeb0c63747ad93136",
+            measurementId: "G-8K011Y290C"
+        };
+        const app = initializeApp(firebaseConfig);
+        const firestore = getFirestore(app);
+
+        document.addEventListener("DOMContentLoaded", function () {
+            var quill = new Quill('#editor', {
+                theme: 'snow',
+                modules: {
+                    toolbar: [
+                        [{ size: ['small', false, 'large', 'huge'] }],
+                        ['bold', 'italic', 'underline'],
+                        ['link', 'image'],
+                    ]
+                }
+            });
+
+            async function extractContentJSON() {
+                const delta = quill.getContents();
+
+                const content = delta.ops.map((op) => {
+                    if (op.insert.image) {
+                        return {
+                            type: "image",
+                            value: op.insert.image,
+                        };
+                    } else if (op.insert.video) {
+                        return {
+                            type: "video",
+                            value: op.insert.video,
+                        };
+                    } else if (typeof op.insert === "string") {
+                        const splitValues = op.insert.split(/(\n|\t)/); // Split by newlines and tabs, keeping the delimiters
+                        return splitValues.map(value => {
+                            if (value === "\n") {
+                                return {
+                                    type: "newline",
+                                    value: "\n",
+                                    style: {},
+                                };
+                            } else if (value === "\t") {
+                                return {
+                                    type: "tab",
+                                    value: "\t",
+                                    style: {},
+                                };
+                            } else {
+                                const style = {};
+                                if (op.attributes) {
+                                    if (op.attributes.bold) style.fontWeight = "bold";
+                                    if (op.attributes.italic) style.fontStyle = "italic";
+                                    if (op.attributes.color) style.color = op.attributes.color;
+                                    if (op.attributes.size) {
+                                        const sizeMap = {
+                                            small: 12,
+                                            normal: 14,
+                                            large: 18,
+                                            huge: 24,
+                                        };
+                                        style.fontSize = sizeMap[op.attributes.size] || 14;
+                                    }
+                                }
+                                return {
+                                    type: "text",
+                                    value: value,
+                                    style: style,
+                                };
+                            }
+                        });
+                    }
+
+                    return null;
+                }).filter(Boolean);
+
+                const flatContent = content.flat(Infinity);
+                const articleData = {
+                    title: document.getElementById("title").value,
+                    slug: document.getElementById("slug").value,
+                    createdAt: new Date().toISOString(),
+                    updatedAt: new Date().toISOString(),
+                    author: localStorage.getItem("name"),
+                    category: document.getElementById("category").value,
+                    tags: document.getElementById("tags").value.split(',').map(tag => tag.trim()),
+                    excerpt: document.getElementById("excerpt").value,
+                    readTime: parseInt(document.getElementById("readTime").value),
+                    status: document.getElementById("status").value,
+                    featuredImage: document.getElementById("featuredImage").value,
+                    publishDate: new Date().toISOString(),
+                    content: flatContent,
+                };
+
+                try {
+                    await addDoc(collection(firestore, "articles"), articleData);
+                    console.log(articleData);
+                    alert("Article prepared successfully!");
+                    form.reset();
+                    quill.setContents([]);
+                } catch (error) {
+                    console.error("Error saving article: ", error);
+                    document.getElementById('errorMessage').textContent = 'An error occurred. Please try again later.';
+                }
+            }
+
+            const form = document.querySelector('form');
+            form.addEventListener('submit', function (e) {
+                e.preventDefault();
+                extractContentJSON();
+            });
+        });
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/quill@2.0.2/dist/quill.js"></script>
+</body>
+
+</html>

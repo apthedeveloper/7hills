@@ -1,0 +1,110 @@
+/* Global Styles */
+:root {
+    --font-family: Arial, sans-serif;
+    --primary-bg: #f4f4f9;
+    --white: #fff;
+    --primary-color: #007bff;
+    --primary-hover: #0056b3;
+    --secondary-color: #4CAF50;
+    --secondary-hover: #45a049;
+    --danger-color: #dc3545;
+    --danger-hover: #c82333;
+    --font-size-small: 14px;
+    --font-size-medium: 16px;
+    --font-size-large: 24px;
+    --border-radius: 8px;
+    --box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    --box-shadow-light: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+body {
+    font-family: var(--font-family);
+    margin: 0;
+    padding: 0;
+    background-color: var(--primary-bg);
+    color: #333;
+}
+
+/* Containers */
+.container, .login-container {
+    width: 80%;
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: var(--white);
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow-light);
+}
+
+.login-container {
+    max-width: 400px;
+    text-align: center;
+}
+
+/* Typography */
+h1 {
+    text-align: center;
+    font-size: var(--font-size-large);
+    margin-bottom: 20px;
+}
+
+label {
+    font-size: var(--font-size-small);
+    font-weight: bold;
+    margin-bottom: 5px;
+    display: block;
+    color: #555;
+}
+
+/* Forms */
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    font-size: var(--font-size-small);
+    border: 1px solid #ccc;
+    border-radius: var(--border-radius);
+}
+
+#editor {
+    height: 300px;
+    border: 1px solid #ccc;
+    border-radius: var(--border-radius);
+}
+
+/* Buttons */
+button, .submit-btn, .logout-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: var(--font-size-medium);
+    color: var(--white);
+    background-color: var(--primary-color);
+    border: none;
+    border-radius: var(--border-radius);
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover, .submit-btn:hover {
+    background-color: var(--primary-hover);
+}
+
+.logout-btn {
+    float: right;
+    background-color: var(--danger-color);
+}
+
+.logout-btn:hover {
+    background-color: var(--danger-hover);
+}
+
+/* Messages */
+.error-message {
+    color: red;
+    font-size: var(--font-size-small);
+    margin-top: 10px;
+}

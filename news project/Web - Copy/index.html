@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <div class="login-container">
+        <h1>Login</h1>
+        <form id="loginForm">
+            <div class="form-group">
+                <label for="username">Username</label>
+                <input type="text" id="username" placeholder="Enter your username" required>
+            </div>
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Enter your password" required>
+            </div>
+            <div class="form-group">
+                <button type="submit" class="submit-btn">Login</button>
+            </div>
+            <p id="errorMessage" class="error-message"></p>
+        </form>
+    </div>
+
+
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/10.7.2/firebase-app.js";
+        import { getFirestore, collection, query, where, getDocs } from "https://www.gstatic.com/firebasejs/10.7.2/firebase-firestore.js";
+
+        const firebaseConfig = {
+            apiKey: "AIzaSyClY1nI3WSYzWZRjzzuQfp2c6SqS2Kgh7s",
+            authDomain: "newsapp-sevenhillscyberwall.firebaseapp.com",
+            projectId: "newsapp-sevenhillscyberwall",
+            storageBucket: "newsapp-sevenhillscyberwall.appspot.com",
+            messagingSenderId: "281975642371",
+            appId: "1:281975642371:web:02bbbaeb0c63747ad93136",
+            measurementId: "G-8K011Y290C"
+        };
+
+        const app = initializeApp(firebaseConfig);
+        const firestore = getFirestore(app);
+
+        document.getElementById('loginForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            const username = document.getElementById('username').value;
+            const password = document.getElementById('password').value;
+
+            try {
+                // Reference the "admin" collection
+                const adminCollection = collection(firestore, 'admin');
+
+                // Query to find a document matching username, password, and role
+                const q = query(
+                    adminCollection,
+                    where("username", "==", username),
+                    where("password", "==", password),
+                    where("role", "==", "editor")
+                );
+
+                const querySnapshot = await getDocs(q);
+
+                if (!querySnapshot.empty) {
+                    // Fetch the first matching document
+                    const doc = querySnapshot.docs[0].data();
+
+                    localStorage.setItem('isLoggedIn', true);
+                    localStorage.setItem('username', doc.username);
+                    localStorage.setItem('name', doc.name);
+
+                    // Redirect to article.html
+                    window.location.href = 'article.html';
+                } else {
+                    document.getElementById('errorMessage').textContent = 'Invalid credentials or insufficient permissions!';
+                }
+            } catch (error) {
+                console.error("Error authenticating user: ", error);
+                document.getElementById('errorMessage').textContent = 'An error occurred. Please try again later.';
+            }
+        });
+
+    </script>
+</body>
+
+</html>

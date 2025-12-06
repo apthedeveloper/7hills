@@ -1,0 +1,200 @@
+[
+    {
+        "ip": "192.168.29.1",
+        "hostname": "reliance.reliance",
+        "vulnerabilities": [
+            {
+                "type": "http-csrf",
+                "description": "Spidering limited to: maxdepth=3; maxpagecount=20; withinhost=reliance.reliance\n  Found the following possible CSRF vulnerabilities: \n    \n    Path: http://reliance.reliance:80/\n    Form id: tf1_username\n    Form action: platform.cgi\n    \n    Path: http://reliance.reliance:80/platform.cgi\n    Form id: tf1_username\n    Form action: platform.cgi",
+                "severity": "Medium",
+                "remediation": "Refer to security patches."
+            },
+            {
+                "type": "http-stored-xss",
+                "description": "Couldn't find any stored XSS vulnerabilities.",
+                "severity": "Medium",
+                "remediation": "Refer to security patches."
+            },
+            {
+                "type": "http-dombased-xss",
+                "description": "Couldn't find any DOM based XSS.",
+                "severity": "Medium",
+                "remediation": "Refer to security patches."
+            },
+            {
+                "type": "http-vuln-cve2014-3704",
+                "description": "ERROR: Script execution failed (use -d to debug)",
+                "severity": "Medium",
+                "remediation": "Refer to security patches."
+            },
+            {
+                "type": "http-dombased-xss",
+                "description": "Couldn't find any DOM based XSS.",
+                "severity": "Medium",
+                "remediation": "Refer to security patches."
+            },
+            {
+                "type": "http-csrf",
+                "description": "Couldn't find any CSRF vulnerabilities.",
+                "severity": "Medium",
+                "remediation": "Refer to security patches."
+            },
+            {
+                "type": "http-server-header",
+                "description": "Web Server",
+                "severity": "Medium",
+                "remediation": "Refer to security patches."
+            },
+            {
+                "type": "http-stored-xss",
+                "description": "Couldn't find any stored XSS vulnerabilities.",
+                "severity": "Medium",
+                "remediation": "Refer to security patches."
+            },
+            {
+                "type": "http-vuln-cve2014-3704",
+                "description": "ERROR: Script execution failed (use -d to debug)",
+                "severity": "Medium",
+                "remediation": "Refer to security patches."
+            },
+            {
+                "type": "http-aspnet-debug",
+                "description": "ERROR: Script execution failed (use -d to debug)",
+                "severity": "Medium",
+                "remediation": "Refer to security patches."
+            },
+            {
+                "type": "fingerprint-strings",
+                "description": "FourOhFourRequest, GetRequest: \n    HTTP/1.1 404 Not Found\n    Server: Linux UPnP/1.0 DLNADOC/1.50 AccessTwine/1.0-RAS Device/reliance.reliance\n    Content-Length: 48\n    Content-Type: text/html\n    <HTML><BODY><H1>404 Not Found</H1></BODY></HTML>\n  HTTPOptions: \n    HTTP/1.1 405 Method Not Allowed\n    Server: Linux UPnP/1.0 DLNADOC/1.50 AccessTwine/1.0-RAS Device/reliance.reliance\n    Content-Length: 57\n    Content-Type: text/html\n    <HTML><BODY><H1>405 Method Not Allowed</H1></BODY></HTML>",
+                "severity": "Medium",
+                "remediation": "Refer to security patches."
+            },
+            {
+                "type": "fingerprint-strings",
+                "description": "FourOhFourRequest: \n    HTTP/1.0 400 Bad Request\n    Content-Length: 11\n    Content-Type: text/html\n    Connection: close\n    Server: JCOW414/JUICEJFV-1.3.31\n    Request\n  GetRequest: \n    HTTP/1.0 503 Service Unavailable\n    Content-Length: 19\n    Content-Type: text/html\n    Connection: close\n    Server: JCOW414/JUICEJFV-1.3.31\n    Service Unavailable\n  HTTPOptions: \n    HTTP/1.0 501 Not Implemented\n    Content-Length: 15\n    Content-Type: text/html\n    Connection: close\n    Server: JCOW414/JUICEJFV-1.3.31\n    implemented",
+                "severity": "Medium",
+                "remediation": "Refer to security patches."
+            },
+            {
+                "type": "http-server-header",
+                "description": "JCOW414/JUICEJFV-1.3.31",
+                "severity": "Medium",
+                "remediation": "Refer to security patches."
+            },
+            {
+                "type": "http-aspnet-debug",
+                "description": "ERROR: Script execution failed (use -d to debug)",
+                "severity": "Medium",
+                "remediation": "Refer to security patches."
+            },
+            {
+                "type": "fingerprint-strings",
+                "description": "DNSStatusRequestTCP, JavaRMI, LANDesk-RC, LDAPBindReq, NotesRPC, SMBProgNeg, WMSRequest, X11Probe, afp, giop, ms-sql-s, oracle-tns: \n    (null) 400 Bad Request\n    Content-Length: 11\n    Content-Type: text/html\n    Connection: close\n    Request\n  FourOhFourRequest: \n    HTTP/1.0 400 Bad Request\n    Content-Length: 11\n    Content-Type: text/html\n    Connection: close\n    Server: JCOW414/JUICEJFV-1.3.31\n    Request",
+                "severity": "Medium",
+                "remediation": "Refer to security patches."
+            },
+            {
+                "type": "http-server-header",
+                "description": "JCOW414/JUICEJFV-1.3.31",
+                "severity": "Medium",
+                "remediation": "Refer to security patches."
+            },
+            {
+                "type": "http-vuln-cve2014-3704",
+                "description": "ERROR: Script execution failed (use -d to debug)",
+                "severity": "Medium",
+                "remediation": "Refer to security patches."
+            }
+        ]
+    },
+    {
+        "ip": "192.168.29.114",
+        "hostname": "Unknown-192.168.29.114",
+        "vulnerabilities": [
+            {
+                "type": "None",
+                "description": "No known vulnerabilities detected.",
+                "severity": "Low",
+                "remediation": "Keep firmware and software updated."
+            }
+        ]
+    },
+    {
+        "ip": "192.168.29.166",
+        "hostname": "Dhanvi",
+        "vulnerabilities": [
+            {
+                "type": "None",
+                "description": "No known vulnerabilities detected.",
+                "severity": "Low",
+                "remediation": "Keep firmware and software updated."
+            }
+        ]
+    },
+    {
+        "ip": "192.168.29.245",
+        "hostname": "host.docker.internal",
+        "vulnerabilities": [
+            {
+                "type": "http-dombased-xss",
+                "description": "Couldn't find any DOM based XSS.",
+                "severity": "Medium",
+                "remediation": "Refer to security patches."
+            },
+            {
+                "type": "http-csrf",
+                "description": "Couldn't find any CSRF vulnerabilities.",
+                "severity": "Medium",
+                "remediation": "Refer to security patches."
+            },
+            {
+                "type": "http-stored-xss",
+                "description": "Couldn't find any stored XSS vulnerabilities.",
+                "severity": "Medium",
+                "remediation": "Refer to security patches."
+            },
+            {
+                "type": "http-server-header",
+                "description": "Microsoft-HTTPAPI/2.0",
+                "severity": "Medium",
+                "remediation": "Refer to security patches."
+            }
+        ]
+    },
+    {
+        "ip": "192.168.29.34",
+        "hostname": "Unknown-192.168.29.34",
+        "vulnerabilities": [
+            {
+                "type": "None",
+                "description": "No known vulnerabilities detected.",
+                "severity": "Low",
+                "remediation": "Keep firmware and software updated."
+            }
+        ]
+    },
+    {
+        "ip": "192.168.29.36",
+        "hostname": "Unknown-192.168.29.36",
+        "vulnerabilities": [
+            {
+                "type": "None",
+                "description": "No known vulnerabilities detected.",
+                "severity": "Low",
+                "remediation": "Keep firmware and software updated."
+            }
+        ]
+    },
+    {
+        "ip": "192.168.29.98",
+        "hostname": "Unknown-192.168.29.98",
+        "vulnerabilities": [
+            {
+                "type": "None",
+                "description": "No known vulnerabilities detected.",
+                "severity": "Low",
+                "remediation": "Keep firmware and software updated."
+            }
+        ]
+    }
+]

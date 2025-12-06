@@ -1,0 +1,21 @@
+{
+    "ip": "192.168.29.32",
+    "vulnerabilities": [
+        {
+            "port": 443,
+            "issue": "Port 443 open",
+            "risk_level": "Medium",
+            "description": "Potential SSL Weakness",
+            "solution": "Ensure HTTPS has strong encryption.",
+            "cve": "CVE-2020-1971"
+        },
+        {
+            "port": 554,
+            "issue": "Port 554 open",
+            "risk_level": "High",
+            "description": "RTSP Stream May Be Public",
+            "solution": "Disable RTSP or require authentication.",
+            "cve": "CVE-2018-4013"
+        }
+    ]
+}

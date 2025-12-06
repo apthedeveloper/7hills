@@ -1,0 +1,4 @@
+Remediation Recommendations:
+- Enable Secure Boot in BIOS/UEFI settings.
+- Keep firmware and BIOS updated.
+- Monitor logs regularly for unauthorized access.

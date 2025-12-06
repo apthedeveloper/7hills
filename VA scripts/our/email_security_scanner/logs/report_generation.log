@@ -1,0 +1,33 @@
+2025-03-17 11:24:03,383 - INFO - Starting security scan for nkparekh2511@gmail.com (Scan ID: SCAN-20250317112403)
+2025-03-17 11:24:03,948 - INFO - JSON report saved: reports\scan_results_20250317_112403.json
+2025-03-17 11:24:03,949 - INFO - CSV report saved: reports\scan_results_20250317_112403.csv
+2025-03-17 11:24:03,957 - INFO - PDF report saved: reports\scan_results_20250317_112403.pdf
+2025-03-17 11:24:03,959 - INFO - Scan completed for nkparekh2511@gmail.com (Scan ID: SCAN-20250317112403)
+2025-03-17 11:31:27,316 - INFO - Starting security scan for nkparekh2511@gmail.com (Scan ID: SCAN-20250317113127)
+2025-03-17 11:31:28,117 - INFO - JSON report saved: reports\scan_results_20250317_113128.json
+2025-03-17 11:31:28,118 - INFO - CSV report saved: reports\scan_results_20250317_113128.csv
+2025-03-17 11:31:28,128 - INFO - PDF report saved: reports\scan_results_20250317_113128.pdf
+2025-03-17 11:31:28,129 - INFO - Scan completed for nkparekh2511@gmail.com (Scan ID: SCAN-20250317113127)
+2025-03-17 11:44:33,758 - INFO - Starting security scan for nkparekh2511@gmail.com (Scan ID: SCAN-20250317114433)
+2025-03-17 11:44:33,921 - ERROR - Error scanning nkparekh2511@gmail.com: too many values to unpack (expected 4)
+2025-03-17 11:45:14,422 - INFO - Starting security scan for nkparekh2511@gmail.com (Scan ID: SCAN-20250317114514)
+2025-03-17 11:45:14,439 - ERROR - Error scanning nkparekh2511@gmail.com: too many values to unpack (expected 4)
+2025-03-17 11:50:43,768 - INFO - Starting security scan for nkparekh2511@gmail.com (Scan ID: SCAN-20250317115043)
+2025-03-17 11:50:43,782 - ERROR - Error scanning nkparekh2511@gmail.com: too many values to unpack (expected 2)
+2025-03-17 11:51:06,114 - INFO - Starting security scan for nkparekh2511@gmail.com (Scan ID: SCAN-20250317115106)
+2025-03-17 11:51:06,132 - ERROR - Error scanning nkparekh2511@gmail.com: too many values to unpack (expected 2)
+2025-03-17 11:54:30,371 - INFO - Starting security scan for nkparekh2511@gmail.com (Scan ID: SCAN-20250317115430)
+2025-03-17 11:54:31,138 - INFO - JSON report saved: reports\scan_results_20250317_115431.json
+2025-03-17 11:54:31,139 - INFO - CSV report saved: reports\scan_results_20250317_115431.csv
+2025-03-17 11:54:31,148 - INFO - PDF report saved: reports\scan_results_20250317_115431.pdf
+2025-03-17 11:54:31,149 - INFO - Scan completed for nkparekh2511@gmail.com (Scan ID: SCAN-20250317115430)
+2025-03-17 11:58:02,889 - INFO - Starting security scan for nparekh2511@yahoo.com (Scan ID: SCAN-20250317115802)
+2025-03-17 11:58:08,942 - INFO - JSON report saved: reports\scan_results_20250317_115808.json
+2025-03-17 11:58:08,943 - INFO - CSV report saved: reports\scan_results_20250317_115808.csv
+2025-03-17 11:58:08,954 - INFO - PDF report saved: reports\scan_results_20250317_115808.pdf
+2025-03-17 11:58:08,958 - INFO - Scan completed for nparekh2511@yahoo.com (Scan ID: SCAN-20250317115802)
+2025-03-17 12:03:09,868 - INFO - Starting security scan for nparekh2511@yahoo.com (Scan ID: SCAN-20250317120309)
+2025-03-17 12:03:15,396 - INFO - JSON report saved: reports\scan_results_20250317_120315.json
+2025-03-17 12:03:15,397 - INFO - CSV report saved: reports\scan_results_20250317_120315.csv
+2025-03-17 12:03:15,406 - INFO - PDF report saved: reports\scan_results_20250317_120315.pdf
+2025-03-17 12:03:15,408 - INFO - Scan completed for nparekh2511@yahoo.com (Scan ID: SCAN-20250317120309)

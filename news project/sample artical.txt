@@ -1,0 +1,46 @@
+{
+  "title": "Sample News Title",          // Title of the article (String)
+  "slug": "sample-news-title",           // URL-friendly title (String)
+  "content": [
+    {
+      "type": "text",                    // Type of content (text, image, video, etc.)
+      "value": "This is the text of the article.", // Actual text content
+      "style": {
+        "fontSize": 16,
+        "fontWeight": "bold",
+        "color": "#000000"               // Text style (optional)
+      }
+    },
+    {
+      "type": "image",                   // Type (image)
+      "value": "https://path-to-image.jpg" // URL to the image in Firebase Storage
+    },
+    {
+      "type": "video",                   // Type (video)
+      "value": "https://path-to-video.mp4" // URL to the video in Firebase Storage
+    },
+    {
+      "type": "text",
+      "value": "This is another text block.",
+      "style": {
+        "fontSize": 14,
+        "fontWeight": "normal",
+        "color": "#555555"
+      }
+    }
+  ],
+  "createdAt": "2024-11-01T00:00:00Z",    // Timestamp when the article was created
+  "updatedAt": "2024-11-02T00:00:00Z",    // Timestamp of the last update
+  "author": "Author Name",                 // Name of the author
+  "category": "Technology",                // Category of the article (String, e.g., "Tech", "Health", etc.)
+  "tags": ["innovation", "AI", "gadgets"], // Tags to categorize the article (Array of Strings)
+  "excerpt": "A brief summary of the article content for readers.", // Short summary of the article (String)
+  "readTime": 5,                           // Estimated reading time in minutes (Integer)
+  "status": "published",                   // Article status (String, e.g., "draft", "published")
+  "featuredImage": "https://path-to-featured-image.jpg", // URL to featured image (Optional, String)
+  "language": "en",                        // Language of the article (String)
+  "publishDate": "2024-11-01T09:00:00Z"    // Date when the article was published (Timestamp)
+}
+
+
+

@@ -1,0 +1,34 @@
+[{
+    "nodename": "router",
+    "data": [
+        {
+            "ipaddress": "x.x.x.x",
+            "host": "xxxx",
+            "password": "xxxx"
+        },
+        {
+            "ipaddress": "x.x.x.x",
+            "host": "xxxx",
+            "password": "xxxx"
+        }
+    ]
+},
+{
+    "nodename": "switch",
+    "data": [
+        {
+            "ipaddress": "x.x.x.x",
+            "host": "xxxx",
+            "password": "xxxx"
+        },
+        {
+            "ipaddress": "x.x.x.x",
+            "host": "xxxx",
+            "password": "xxxx"
+        }
+    ]
+}
+
+]
+
+

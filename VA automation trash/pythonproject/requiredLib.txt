@@ -1,0 +1,11 @@
+pip
+scapy
+xlsxwriter
+python-docx
+lxml
+pandas
+
+
+
+
+%USERPROFILE%\AppData\Local\Microsoft\WindowsApps

@@ -1,0 +1,56 @@
+{
+    "Scan ID": "SCAN-20250326153738",
+    "Email Address": "nparekh2511@yahoo.com",
+    "Email Domain": "yahoo.com",
+    "Email Server IP": "67.195.204.73",
+    "Timestamp": "2025-03-26 15:37:59",
+    "SPF Record": {
+        "Result": "\"v=spf1 redirect=_spf.mail.yahoo.com\"",
+        "Status": "Valid"
+    },
+    "DKIM": {
+        "Result": "\u274c No DKIM record found",
+        "Status": "Disabled"
+    },
+    "DMARC": {
+        "Result": "\"v=DMARC1; p=reject; pct=100; rua=mailto:d@rua.agari.com; ruf=mailto:d@ruf.agari.com;\"",
+        "Status": "Quarantine"
+    },
+    "MX Record": {
+        "Result": [
+            "mta7.am0.yahoodns.net.",
+            "mta6.am0.yahoodns.net.",
+            "mta5.am0.yahoodns.net."
+        ],
+        "Status": "Valid"
+    },
+    "TLS Version": {
+        "Result": "TLS 1.3",
+        "Status": "Secure"
+    },
+    "Blacklist Status": {
+        "Result": "Not Listed",
+        "Status": [
+            "Listed",
+            "High Risk"
+        ]
+    },
+    "Phishing Test": {
+        "Result": "Pass",
+        "Status": [
+            "Fail",
+            "High Risk"
+        ]
+    },
+    "Malware Check": {
+        "Result": "No Malware Found",
+        "Status": "Safe"
+    },
+    "VirusTotal Scan": {
+        "Result": "\u26a0\ufe0f No file found for VirusTotal scan.",
+        "Status": "Not Checked"
+    },
+    "Overall Risk Score": "Medium",
+    "Critical Issues Identified": "No",
+    "Recommended Actions": "Fix SPF/DKIM/DMARC, Patch Vulnerabilities, Secure Email Gateways"
+}
